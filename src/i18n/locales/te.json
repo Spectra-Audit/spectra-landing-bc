@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Spectra Audit - AI ఆధారిత బ్లాక్‌చైన్ భద్రత ఆడిట్‌లు",
-    "description": "0 నుండి 100 వరకు ఒక భద్రతా స్కోరు, దాని వెనుక ఆధారాలతో. ధృవీకరించదగిన రియల్-టైమ్ AI ఆడిట్‌లు. నిమిషాల్లో ఉచిత స్మార్ట్ కాంట్రాక్ట్ విశ్లేషణ, రిజిస్ట్రేషన్ లేదు.",
+    "description": "0 నుండి 100 వరకు ఒక భద్రతా స్కోరు, దాని వెనుక ఆధారాలతో. ధృవీకరించదగిన రియల్-టైమ్ AI ఆడిట్‌లు. Ethereum, Polygon. నివేదికలు చదవడం ఉచితం.",
     "keywords": "బ్లాక్‌చైన్ భద్రత, AI ఆడిట్, స్మార్ట్ ఒప్పందం భద్రత, క్రిప్టో భద్రత, DeFi రక్షణ",
     "og": {
       "title": "Spectra Audit - AI ఆధారిత బ్లాక్‌చైన్ భద్రత ఆడిట్‌లు",
@@ -29,7 +29,7 @@
       "languageLabel": "భాష",
       "themeLabel": "థీమ్",
       "connectWithUs": "మాతో సంప్రదించండి",
-      "freeAnalysis": "ఉచిత తక్షణ విశ్లేషణ • రిజిస్ట్రేషన్ అవసరం లేదు"
+      "freeAnalysis": "ఉచిత పబ్లిక్ నివేదికలు • Ethereum మరియు Polygon"
     }
   },
   "hero": {
@@ -69,12 +69,12 @@
     "page": {
       "heroTitle": "స్మార్ట్ ఒప్పందం భద్రత ఆడిట్‌లు",
       "heroSubtitle": "నిమిషాలలో, వారాలలో కాదు",
-      "heroDescription": "ధృవీకరించగల పురామాలతో AI-ఆధారిత స్మార్ట్ ఒప్పందం విశ్లేషణ. 20 నిమిషాలలోపు సమగ్ర భద్రత విశ్లేషణ పొందండి. రిజిస్ట్రేషన్ అవసరం లేదు.",
+      "heroDescription": "ధృవీకరించదగిన ఆధారాలతో AI ఆధారిత స్మార్ట్ కాంట్రాక్ట్ విశ్లేషణ. 20 నిమిషాల్లోపు పూర్తి భద్రతా విశ్లేషణ పొందండి. నివేదికలు చదవడం ఉచితం; ప్రాజెక్ట్‌ను లిస్ట్ చేయడానికి వాలెట్‌తో సైన్ ఇన్ కావాలి.",
       "sampleScoreBadge": "నమూనా",
       "securityAuditTitle": "పబ్లిక్‌గా ధృవీకరించగల ఆడిట్‌లు",
       "securityAuditSubtitle": "మీరు పరిశీలించగల, ఆడిట్ చేయగల మరియు పునరుత్పత్తి చేయగల పారదర్శక పద్ధతి",
       "thirdPartyAudited": "పునరుత్పత్తి చేయగల అన్వేషణలు",
-      "thirdPartyAuditedDesc": "ప్రతి అన్వేషణ దాని వెనుకగు పురామాలు మరియు తర్కంతో వస్తుంది",
+      "thirdPartyAuditedDesc": "ప్రతి ఫైండింగ్ తీవ్రత పబ్లిక్; Pro నివేదికలు పూర్తి కారణాన్ని జోడిస్తాయి",
       "verified": "ధృవీకరించగల",
       "openSource": "పబ్లిక్‌గా ధృవీకరించగల",
       "openSourceDesc": "ప్రతి ఫైండింగ్ తీవ్రత మరియు స్థితి పబ్లిక్‌గా ఉంటాయి, ప్రతి స్కోర్ వెనుక ఉన్న ఆన్-చెయిన్ డేటాతో పాటు",
@@ -235,7 +235,7 @@
     },
     "verifiable": {
       "title": "ధృవీకరించగల పురామాలు",
-      "description": "Every finding includes the reasoning, source data, and reproducible evidence behind it. See exactly how each issue was identified. No black boxes.",
+      "description": "ప్రతి ఫైండింగ్ దాని రకం, తీవ్రత, స్థితితో, ప్రతి స్కోర్ వెనుక ఉన్న ఆన్-చెయిన్ డేటా పక్కన చూపబడుతుంది. Pro నివేదికలు ప్రతి ఫైండింగ్‌కు పూర్తి కారణం మరియు సరిచేసే మార్గదర్శకత్వాన్ని జోడిస్తాయి.",
       "metric": "పూర్తిగా పారదర్శక పద్ధతి",
       "detail": "ఆన్-చైన్ డేటాకు వ్యతిరేకంగా ధృవీకరించగల అన్వేషణలు"
     },
@@ -247,10 +247,10 @@
     },
     "trustIndicators": {
       "monitoring": "ఆన్-డిమాండ్ విశ్లేషణ",
-      "zeroFalsePositives": "అధిక-ఖచ్చితత్వ గుర్తింపు",
+      "zeroFalsePositives": "తీవ్రత ఆధారంగా రేట్ చేసిన ఫైండింగ్‌లు",
       "uptime": "అధిక-అందుబాటు మౌలిక సదుపాయాలు",
       "monitoringDesc": "సమర్పణ సమయంలో AI-ఆధారిత విశ్లేషణ",
-      "zeroFalsePositivesDesc": "AI-ధృవీకరించిన ఖచ్చితత్వం",
+      "zeroFalsePositivesDesc": "ప్రతి ఫైండింగ్ సమాచారపరం నుండి క్లిష్టం వరకు రేట్ చేయబడుతుంది",
       "uptimeDesc": "అధిక లభ్యత మౌలిక సదుపాయం"
     },
     "lossPrevention": "DeFi ప్రోటోకాల్‌ల కోసం అధునాత్మక ముప్పు గుర్తింపు"
@@ -271,7 +271,7 @@
   "cta": {
     "title": "నిమిషాలలో భద్రత. ధృవీకరించడానికి సిద్ధంగా ఉన్నారా?",
     "subtitle": "ధృవీకరించగల AI-ఆధారిత విశ్లేషణతో బలహీనతల కంటే ముందుగా ఉండండి. Spectra Audit తో ప్రారంభించండి మరియు నిమిషాల్లో ప్రాజెక్ట్ యొక్క భద్రత స్థితిని పరిశీలించండి.",
-    "button": "ఇప్పుడే మీ ఉచిత ఆడిట్‌ను ప్రారంభించండి",
+    "button": "మీ ఆడిట్ ప్రారంభించండి",
     "noCreditCard": "క్రెడిట్ కార్డ్ అవసరం లేదు • త్వరిత సెటప్",
     "trustBuilders": {
       "expertSupport": {
@@ -503,7 +503,7 @@
         },
         "riskScoring": {
           "title": "3. ప్రమాద స్కోరింగ్",
-          "description": "Each dimension score is combined against the published weights, with the evidence behind every finding attached."
+          "description": "ప్రతి కోణం స్కోర్‌ను ప్రచురించిన వెయిట్‌లతో కలిపి 0 నుండి 100 వరకు ఒకే భద్రతా స్కోర్‌గా మారుస్తారు."
         }
       }
     },
@@ -588,8 +588,8 @@
       "description": "Multiple specialized AI agents coordinate across code review, economic modeling, and on-chain data, producing findings no single analyzer could surface alone."
     },
     "staticAnalysis": {
-      "title": "బైట్‌కోడ్ & ABI స్థిర విశ్లేషణ",
-      "description": "మా స్కానర్ సంకలనం చేయబడిన బైట్‌కోడ్ మరియు ABI లను నేరుగా పరిశీలిస్తుంది, మూల కోడ్ అందుబాటులో లేకపోయినా లేదా పాక్షికంగా ధృవీకరించబడినా ఒప్పందాల విశ్లేషణకు అనుమతిస్తుంది."
+      "title": "ధృవీకరించిన సోర్స్ కోడ్ విశ్లేషణ",
+      "description": "మా స్కానర్ బ్లాక్ ఎక్స్‌ప్లోరర్‌లో ప్రచురించిన ధృవీకరించిన సోర్స్ కోడ్‌ను విశ్లేషిస్తుంది. ధృవీకరించిన సోర్స్ లేని కాంట్రాక్ట్‌కు అది ధృవీకరించే వరకు కోడ్ స్కోర్ రాదు."
     },
     "multiDimensional": {
       "title": "Multi-Dimensional Scoring",
@@ -679,12 +679,12 @@
     "a1": "Spectra Audit చాలా ఆడిట్‌లను 20 నిమిషాలు లేదా అంతకన్నా తక్కువ సమయంలో పూర్తి చేస్తుంది; సంప్రదాయ మాన్యువల్ ఆడిట్‌లకు రోజులు లేదా వారాలు పడతాయి.",
     "q2": "Spectra Audit ఏ రకాల దుర్బలత్వాలను గుర్తించగలదు?",
     "a2": "Reentrancy, overflow/underflow, యాక్సెస్ కంట్రోల్ లోపాలు, ఆర్థిక దాడి మార్గాలు సహా 15+ వర్గాల దుర్బలత్వాలను Spectra Audit గుర్తిస్తుంది.",
-    "q3": "Spectra Audit సెక్యూరిటీ ఆడిట్ నిజంగా ఉచితమేనా?",
-    "a3": "అవును. క్రెడిట్ కార్డ్ అవసరం లేకుండా Spectra Audit ఉచిత, సమగ్ర సెక్యూరిటీ ఆడిట్‌లను అందిస్తుంది. అధునాతన పర్యవేక్షణ కోసం ప్రీమియం ఫీచర్లు అందుబాటులో ఉన్నాయి.",
+    "q3": "Spectra Audit ఉచితమా?",
+    "a3": "నివేదికలు చదవడం ఉచితం. AI ఆడిట్‌తో ప్రాజెక్ట్‌ను లిస్ట్ చేయడానికి USDC లేదా USDT లో చెల్లించాలి, చెల్లించే ముందు ధర చూపబడుతుంది. Pro ప్రతి ఫైండింగ్ పూర్తి వివరాలు మరియు సరిచేసే మార్గదర్శకత్వాన్ని జోడిస్తుంది.",
     "q4": "Spectra Audit ఫలితాలు ఎంత ఖచ్చితమైనవి?",
     "a4": "We publish no detection-rate figure, because we have not benchmarked one. What we can tell you is how the findings are produced: by AI analysis rather than by human auditors, each one rated by severity and shipped with the evidence behind it so you can check it yourself. Results are informational and do not guarantee that a project is safe.",
     "q5": "Spectra Audit బహుళ బ్లాక్‌చెయిన్‌లకు మద్దతు ఇస్తుందా?",
-    "a5": "అవును. Ethereum, BSC, Polygon, Arbitrum, Optimism సహా ఇతర ప్రధాన EVM-అనుకూల బ్లాక్‌చెయిన్‌లకు Spectra Audit మద్దతు ఇస్తుంది."
+    "a5": "Spectra Audit ప్రస్తుతం Ethereum మరియు Polygon లోని స్మార్ట్ కాంట్రాక్టులకు మద్దతిస్తుంది."
   },
   "notFound": {
     "title": "పేజీ కనుగొనబడలేదు",

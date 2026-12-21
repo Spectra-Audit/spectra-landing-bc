@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Spectra Audit - تدقيق أمان البلوك تشين بالذكاء الاصطناعي",
-    "description": "درجة أمان من 0 إلى 100 مع الأدلة التي تدعمها. تدقيقات بالذكاء الاصطناعي في الوقت الفعلي قابلة للتحقق. تحليل مجاني للعقود الذكية في دقائق، بدون تسجيل.",
+    "description": "درجة أمان من 0 إلى 100 مع الأدلة التي تدعمها. تدقيقات بالذكاء الاصطناعي في الوقت الفعلي قابلة للتحقق. Ethereum وPolygon. قراءة التقارير مجانية.",
     "keywords": "أمان البلوك تشين، تدقيق AI، أمان العقود الذكية، سلامة العملات المشفرة، حماية DeFi",
     "og": {
       "title": "Spectra Audit - تدقيق أمان البلوك تشين بالذكاء الاصطناعي",
@@ -29,7 +29,7 @@
       "languageLabel": "اللغة",
       "themeLabel": "المظهر",
       "connectWithUs": "اتصل بنا",
-      "freeAnalysis": "تحليل فوري مجاني • بدون تسجيل"
+      "freeAnalysis": "تقارير عامة مجانية • Ethereum وPolygon"
     }
   },
   "hero": {
@@ -69,12 +69,12 @@
     "page": {
       "heroTitle": "تدقيقات أمان العقود الذكية",
       "heroSubtitle": "في دقائق، وليس أسابيع",
-      "heroDescription": "تحليل العقود الذكية المدعوم بالذكاء الاصطناعي مع أدلة قابلة للتحقق. احصل على تحليل أمان شامل في أقل من 20 دقيقة. لا تتطلب تسجيل.",
+      "heroDescription": "تحليل للعقود الذكية بالذكاء الاصطناعي مع أدلة قابلة للتحقق. احصل على تحليل أمني كامل في أقل من 20 دقيقة. قراءة التقارير مجانية؛ وإدراج مشروع يتطلب تسجيل الدخول بالمحفظة.",
       "sampleScoreBadge": "عينة",
       "securityAuditTitle": "تدقيقات قابلة للتحقق علنياً",
       "securityAuditSubtitle": "منهجية شفافة يمكنك فحصها وتدقيقها وإعادة إنتاجها",
       "thirdPartyAudited": "اكتشافات قابلة لإعادة الإنتاج",
-      "thirdPartyAuditedDesc": "كل اكتشاف يأتي مصحوباً بالأدلة والمنطق وراءه",
+      "thirdPartyAuditedDesc": "خطورة كل نتيجة معلنة للجميع؛ وتضيف تقارير Pro التعليل الكامل",
       "verified": "قابل للتحقق",
       "openSource": "قابل للتحقق علنياً",
       "openSourceDesc": "خطورة كل نتيجة وحالتها متاحتان للجميع، إلى جانب البيانات على السلسلة التي تستند إليها كل درجة",
@@ -370,7 +370,7 @@
     },
     "verifiable": {
       "title": "الأدلة القابلة للتحقيق",
-      "description": "Every finding includes the reasoning, source data, and reproducible evidence behind it. See exactly how each issue was identified. No black boxes.",
+      "description": "تُعرض كل نتيجة بنوعها وخطورتها وحالتها، بجانب البيانات على السلسلة التي تستند إليها كل درجة. وتضيف تقارير Pro التعليل الكامل لكل نتيجة وإرشادات الإصلاح.",
       "metric": "منهجية شفافة بالكامل",
       "detail": "اكتشافات قابلة للتحقق مقابل بيانات السلسلة"
     },
@@ -382,10 +382,10 @@
     },
     "trustIndicators": {
       "monitoring": "التحليل عند الطلب",
-      "zeroFalsePositives": "اكتشاف عالي الدقة",
+      "zeroFalsePositives": "نتائج مصنّفة حسب الخطورة",
       "uptime": "بنية تحتية عالية التوافر",
       "monitoringDesc": "تحليل بالذكاء الاصطناعي عند الإرسال",
-      "zeroFalsePositivesDesc": "دقة مُتحقَّق منها بالذكاء الاصطناعي",
+      "zeroFalsePositivesDesc": "كل نتيجة مصنّفة من معلوماتية إلى حرجة",
       "uptimeDesc": "بنية تحتية عالية التوافر"
     },
     "lossPrevention": "كشف التهديدات المتقدم لبروتوكولات DeFi"
@@ -406,7 +406,7 @@
   "cta": {
     "title": "الأمان في دقائق. جاهز للتحقق؟",
     "subtitle": "تقدم على الثغرات بتحليل قابل للتحقق مدعوم بالذكاء الاصطناعي. ابدأ مع Spectra Audit وافحص الوضع الأمني لمشروع ما في دقائق.",
-    "button": "ابدأ التدقيق المجاني الخاص بك الآن",
+    "button": "ابدأ التدقيق",
     "noCreditCard": "لا تتطلب بطاقة ائتمان • إعداد سريع",
     "trustBuilders": {
       "expertSupport": {
@@ -638,7 +638,7 @@
         },
         "riskScoring": {
           "title": "3. تسجيل المخاطر",
-          "description": "Each dimension score is combined against the published weights, with the evidence behind every finding attached."
+          "description": "تُجمع درجات كل بُعد وفق الأوزان المنشورة في درجة أمان واحدة من 0 إلى 100."
         }
       }
     },
@@ -723,8 +723,8 @@
       "description": "Multiple specialized AI agents coordinate across code review, economic modeling, and on-chain data, producing findings no single analyzer could surface alone."
     },
     "staticAnalysis": {
-      "title": "التحليل الثابت للبايت كود وABI",
-      "description": "يفحص الماسح الضوئي لدينا البايت كود المترجم وABIs مباشرة، مما يسمح بتحليل العقود حتى عندما لا يكون الكود المصدري متاحاً أو تم التحقق منه جزئياً."
+      "title": "تحليل الشيفرة المصدرية الموثّقة",
+      "description": "يحلّل الماسح لدينا الشيفرة المصدرية الموثّقة المنشورة على مستكشف الكتل. والعقد الذي لا يملك شيفرة موثّقة لا يحصل على درجة للشيفرة حتى يتم توثيقها."
     },
     "multiDimensional": {
       "title": "Multi-Dimensional Scoring",
@@ -814,12 +814,12 @@
     "a1": "تُكمل Spectra Audit معظم عمليات التدقيق في 20 دقيقة أو أقل، مقارنة بأيام أو أسابيع للتدقيق اليدوي التقليدي.",
     "q2": "ما أنواع الثغرات التي يمكن لـ Spectra Audit اكتشافها؟",
     "a2": "تكتشف Spectra Audit أكثر من 15 فئة من الثغرات، بما في ذلك إعادة الدخول (reentrancy)، والتجاوزات الحسابية، ومشكلات التحكم في الوصول، ونواقل الهجوم الاقتصادية.",
-    "q3": "هل تدقيق الأمان من Spectra Audit مجاني حقًا؟",
-    "a3": "نعم. تقدم Spectra Audit تدقيقات أمان شاملة مجانية دون الحاجة إلى بطاقة ائتمان. تتوفر ميزات مدفوعة للمراقبة المتقدمة.",
+    "q3": "هل Spectra Audit مجاني؟",
+    "a3": "قراءة التقارير مجانية. أما إدراج مشروع مع تدقيق بالذكاء الاصطناعي فيُدفع بـ USDC أو USDT، ويُعرض السعر قبل الدفع. ويضيف Pro التفاصيل الكاملة وإرشادات الإصلاح لكل نتيجة.",
     "q4": "ما مدى دقة نتائج Spectra Audit؟",
     "a4": "We publish no detection-rate figure, because we have not benchmarked one. What we can tell you is how the findings are produced: by AI analysis rather than by human auditors, each one rated by severity and shipped with the evidence behind it so you can check it yourself. Results are informational and do not guarantee that a project is safe.",
     "q5": "هل تدعم Spectra Audit عدة سلاسل كتل؟",
-    "a5": "نعم. تدعم Spectra Audit شبكات Ethereum وBSC وPolygon وArbitrum وOptimism وغيرها من الشبكات المتوافقة مع EVM."
+    "a5": "يدعم Spectra Audit حاليًا العقود الذكية على Ethereum وPolygon."
   },
   "notFound": {
     "title": "الصفحة غير موجودة",

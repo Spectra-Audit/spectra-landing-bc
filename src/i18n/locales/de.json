@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Spectra Audit - KI-Sicherheitsaudits für Blockchain",
-    "description": "Ein Sicherheits-Score von 0 bis 100 – mit den Belegen dazu. Echtzeit-KI-Audits, die Sie prüfen können. Smart-Contract-Analyse gratis in Minuten, ohne Anmeldung.",
+    "description": "Ein Sicherheits-Score von 0 bis 100 – mit den Belegen dazu. Echtzeit-KI-Audits, die Sie prüfen können. Ethereum und Polygon. Berichte kostenlos lesbar.",
     "keywords": "Blockchain-Sicherheit, KI-Audit, Smart-Contract-Sicherheit, Krypto-Sicherheit, DeFi-Schutz",
     "og": {
       "title": "Spectra Audit - KI-Sicherheitsaudits für Blockchain",
@@ -29,7 +29,7 @@
       "languageLabel": "Sprache",
       "themeLabel": "Design",
       "connectWithUs": "Verbinden Sie sich mit uns",
-      "freeAnalysis": "Kostenlose sofortige Analyse • Keine Registrierung erforderlich"
+      "freeAnalysis": "Kostenlose öffentliche Berichte • Ethereum und Polygon"
     }
   },
   "hero": {
@@ -69,12 +69,12 @@
     "page": {
       "heroTitle": "Smart Contract Sicherheitsaudits",
       "heroSubtitle": "in Minuten, nicht Wochen",
-      "heroDescription": "KI-gestützte Smart Contract Analyse mit verifizierbaren Nachweisen. Erhalten Sie umfassende Sicherheitsanalysen in unter 20 Minuten. Keine Registrierung erforderlich.",
+      "heroDescription": "KI-gestützte Smart-Contract-Analyse mit überprüfbaren Belegen. Erhalten Sie in unter 20 Minuten eine vollständige Sicherheitsanalyse. Berichte sind kostenlos lesbar; zum Eintragen eines Projekts melden Sie sich mit Ihrer Wallet an.",
       "sampleScoreBadge": "Beispiel",
       "securityAuditTitle": "Öffentlich verifizierbare Audits",
       "securityAuditSubtitle": "Transparente Methodik, die Sie inspizieren, auditieren und reproduzieren können",
       "thirdPartyAudited": "Reproduzierbare Befunde",
-      "thirdPartyAuditedDesc": "Jeder Befund kommt mit den Beweisen und der Begründung dahinter",
+      "thirdPartyAuditedDesc": "Der Schweregrad jedes Befunds ist öffentlich; Pro-Berichte ergänzen die vollständige Begründung",
       "verified": "Verifizierbar",
       "openSource": "Öffentlich verifizierbar",
       "openSourceDesc": "Schweregrad und Status jedes Befunds sind öffentlich, neben den On-Chain-Daten hinter jedem Wert",
@@ -235,7 +235,7 @@
     },
     "verifiable": {
       "title": "Verifizierbare Nachweise",
-      "description": "Every finding includes the reasoning, source data, and reproducible evidence behind it. See exactly how each issue was identified. No black boxes.",
+      "description": "Jeder Befund wird mit Typ, Schweregrad und Status aufgeführt, neben den On-Chain-Daten hinter jedem Score. Pro-Berichte ergänzen die vollständige Begründung und Hinweise zur Behebung.",
       "metric": "Vollständig transparente Methodik",
       "detail": "Befunde anhand von On-Chain-Daten verifizierbar"
     },
@@ -247,10 +247,10 @@
     },
     "trustIndicators": {
       "monitoring": "Analyse auf Abruf",
-      "zeroFalsePositives": "Hochgenaue Erkennung",
+      "zeroFalsePositives": "Befunde mit Schweregrad",
       "uptime": "Hochverfügbare Infrastruktur",
       "monitoringDesc": "KI-gestützte Analyse bei Einreichung",
-      "zeroFalsePositivesDesc": "KI-verifizierte Genauigkeit",
+      "zeroFalsePositivesDesc": "Jeder Befund von informativ bis kritisch eingestuft",
       "uptimeDesc": "Hochverfügbare Infrastruktur"
     },
     "lossPrevention": "Fortgeschrittene Bedrohungserkennung für DeFi-Protokolle"
@@ -271,7 +271,7 @@
   "cta": {
     "title": "Sicherheit in Minuten. Bereit zur Überprüfung?",
     "subtitle": "Bleiben Sie Schwachstellen einen Schritt voraus mit verifizierbarer KI-gestützter Analyse. Starten Sie mit Spectra Audit und inspizieren Sie die Sicherheitslage eines Projekts in Minuten.",
-    "button": "Starten Sie jetzt Ihr kostenloses Audit",
+    "button": "Audit starten",
     "noCreditCard": "Keine Kreditkarte erforderlich • Schnelle Einrichtung",
     "trustBuilders": {
       "expertSupport": {
@@ -503,7 +503,7 @@
         },
         "riskScoring": {
           "title": "3. Risikobewertung",
-          "description": "Each dimension score is combined against the published weights, with the evidence behind every finding attached."
+          "description": "Die Scores der einzelnen Dimensionen werden mit den veröffentlichten Gewichtungen zu einem Sicherheitsscore von 0 bis 100 zusammengeführt."
         }
       }
     },
@@ -588,8 +588,8 @@
       "description": "Multiple specialized AI agents coordinate across code review, economic modeling, and on-chain data, producing findings no single analyzer could surface alone."
     },
     "staticAnalysis": {
-      "title": "Bytecode- und ABI-Static-Analyse",
-      "description": "Unser Scanner inspiziert kompilierten Bytecode und ABIs direkt und ermöglicht die Analyse von Verträgen, auch wenn der Quellcode nicht verfügbar oder nur teilweise verifiziert ist."
+      "title": "Analyse des verifizierten Quellcodes",
+      "description": "Unser Scanner analysiert den verifizierten Quellcode, der im Block-Explorer veröffentlicht ist. Ein Vertrag ohne verifizierten Quellcode erhält keinen Code-Score, bis sein Quellcode verifiziert ist."
     },
     "multiDimensional": {
       "title": "Multi-Dimensional Scoring",
@@ -679,12 +679,12 @@
     "a1": "Spectra Audit schließt die meisten Audits in 20 Minuten oder weniger ab – statt der Tage oder Wochen eines traditionellen manuellen Audits.",
     "q2": "Welche Arten von Schwachstellen erkennt Spectra Audit?",
     "a2": "Spectra Audit erkennt über 15 Schwachstellen-Kategorien, darunter Reentrancy, Overflow/Underflow, Zugriffskontrollprobleme und ökonomische Angriffsvektoren.",
-    "q3": "Ist das Sicherheits-Audit von Spectra Audit wirklich kostenlos?",
-    "a3": "Ja. Spectra Audit bietet kostenlose, umfassende Sicherheits-Audits ohne Kreditkarte. Premium-Funktionen für erweitertes Monitoring sind verfügbar.",
+    "q3": "Ist Spectra Audit kostenlos?",
+    "a3": "Das Lesen von Berichten ist kostenlos. Das Eintragen eines Projekts mit KI-Audit wird in USDC oder USDT bezahlt, und der Preis wird vor der Zahlung angezeigt. Pro ergänzt die vollständigen Details und Behebungshinweise zu jedem Befund.",
     "q4": "Wie genau sind die Ergebnisse von Spectra Audit?",
     "a4": "We publish no detection-rate figure, because we have not benchmarked one. What we can tell you is how the findings are produced: by AI analysis rather than by human auditors, each one rated by severity and shipped with the evidence behind it so you can check it yourself. Results are informational and do not guarantee that a project is safe.",
     "q5": "Unterstützt Spectra Audit mehrere Blockchains?",
-    "a5": "Ja. Spectra Audit unterstützt Ethereum, BSC, Polygon, Arbitrum, Optimism und weitere EVM-kompatible Blockchains."
+    "a5": "Spectra Audit unterstützt derzeit Smart Contracts auf Ethereum und Polygon."
   },
   "notFound": {
     "title": "Seite nicht gefunden",
