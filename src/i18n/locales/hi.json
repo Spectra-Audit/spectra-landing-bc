@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Spectra Audit - AI संचालित ब्लॉकचेन सुरक्षा ऑडिट",
-    "description": "0 से 100 तक एक सुरक्षा स्कोर, उसके पीछे के सबूत के साथ। सत्यापन योग्य रीयल-टाइम AI ऑडिट। मिनटों में मुफ़्त स्मार्ट कॉन्ट्रैक्ट विश्लेषण, बिना रजिस्ट्रेशन।",
+    "description": "0 से 100 तक एक सुरक्षा स्कोर, उसके पीछे के सबूत के साथ। सत्यापन योग्य रीयल-टाइम AI ऑडिट। Ethereum और Polygon. रिपोर्ट पढ़ना मुफ़्त।",
     "keywords": "ब्लॉकचेन सुरक्षा, AI ऑडिट, स्मार्ट अनुबंध सुरक्षा, क्रिप्टो सुरक्षा, DeFi सुरक्षा",
     "og": {
       "title": "Spectra Audit - AI संचालित ब्लॉकचेन सुरक्षा ऑडिट",
@@ -29,7 +29,7 @@
       "languageLabel": "भाषा",
       "themeLabel": "थीम",
       "connectWithUs": "हमसे जुड़ें",
-      "freeAnalysis": "मुफ्त त्वरित विश्लेषण • पंजीकरण की आवश्यकता नहीं"
+      "freeAnalysis": "मुफ़्त सार्वजनिक रिपोर्ट • Ethereum और Polygon"
     }
   },
   "hero": {
@@ -69,12 +69,12 @@
     "page": {
       "heroTitle": "स्मार्ट कॉन्ट्रैक्ट सुरक्षा ऑडिट",
       "heroSubtitle": "मिनटों में, सप्ताह में नहीं",
-      "heroDescription": "सत्यापन योग्य साक्ष्य के साथ AI-संचालित स्मार्ट कॉन्ट्रैक्ट विश्लेषण। 20 मिनट से कम में व्यापक सुरक्षा विश्लेषण प्राप्त करें। पंजीकरण की आवश्यकता नहीं।",
+      "heroDescription": "सत्यापन योग्य प्रमाणों के साथ AI-संचालित स्मार्ट कॉन्ट्रैक्ट विश्लेषण। 20 मिनट से कम में पूरा सुरक्षा विश्लेषण पाएँ। रिपोर्ट पढ़ना मुफ़्त है; प्रोजेक्ट लिस्ट करने के लिए वॉलेट से साइन इन करना होता है।",
       "sampleScoreBadge": "नमूना",
       "securityAuditTitle": "सार्वजनिक रूप से सत्यापन योग्य ऑडिट",
       "securityAuditSubtitle": "पारदर्शी कार्यप्रणाली जिसकी आप जांच, ऑडिट और पुनरुत्पादन कर सकते हैं",
       "thirdPartyAudited": "पुनरुत्पादन योग्य निष्कर्ष",
-      "thirdPartyAuditedDesc": "हर खोज इसके पीछे के साक्ष्य और तर्क के साथ आती है",
+      "thirdPartyAuditedDesc": "हर फ़ाइंडिंग की गंभीरता सार्वजनिक है; Pro रिपोर्ट पूरा तर्क जोड़ती हैं",
       "verified": "सत्यापन योग्य",
       "openSource": "सार्वजनिक रूप से सत्यापन योग्य",
       "openSourceDesc": "हर फ़ाइंडिंग की गंभीरता और स्थिति सार्वजनिक है, हर स्कोर के पीछे के ऑन-चेन डेटा के साथ",
@@ -105,8 +105,6 @@
       "scanTime": "≤20-मिनट ऑडिट",
       "aiPoweredAnalysis": "AI-संचालित विश्लेषण",
       "aiPoweredAnalysisDesc": "तेज़, स्वचालित सुरक्षा स्कैनिंग",
-      "highAccuracy": "उच्च सटीकता",
-      "highAccuracyDesc": "AI-सत्यापित परिणाम जिन पर आप भरोसा कर सकते हैं",
       "multiDimensional": "बहु-आयामी",
       "multiDimensionalDesc": "Multi-factor security scoring",
       "liveStatusTitle": "व्यापक सुरक्षा विश्लेषण",
@@ -235,7 +233,7 @@
     },
     "verifiable": {
       "title": "सत्यापन योग्य सबूत",
-      "description": "Every finding includes the reasoning, source data, and reproducible evidence behind it. See exactly how each issue was identified. No black boxes.",
+      "description": "हर फ़ाइंडिंग उसके प्रकार, गंभीरता और स्थिति के साथ, हर स्कोर के पीछे के ऑन-चेन डेटा के पास दिखाई जाती है। Pro रिपोर्ट हर फ़ाइंडिंग का पूरा तर्क और सुधार मार्गदर्शन जोड़ती हैं।",
       "metric": "पूरी तरह से पारदर्शी कार्यप्रणाली",
       "detail": "ऑन-चेन डेटा के विरुद्ध सत्यापन योग्य निष्कर्ष"
     },
@@ -247,10 +245,10 @@
     },
     "trustIndicators": {
       "monitoring": "ऑन-डिमांड विश्लेषण",
-      "zeroFalsePositives": "उच्च-सटीकता पहचान",
+      "zeroFalsePositives": "गंभीरता के अनुसार रेटेड फ़ाइंडिंग",
       "uptime": "उच्च-उपलब्धता बुनियादी ढांचा",
       "monitoringDesc": "सबमिशन पर AI-संचालित विश्लेषण",
-      "zeroFalsePositivesDesc": "AI-सत्यापित सटीकता",
+      "zeroFalsePositivesDesc": "हर फ़ाइंडिंग सूचनात्मक से गंभीर तक रेटेड",
       "uptimeDesc": "उच्च उपलब्धता अवसंरचना"
     },
     "lossPrevention": "DeFi प्रोटोकॉल के लिए उन्नत खतरा पता लगाना"
@@ -271,7 +269,7 @@
   "cta": {
     "title": "मिनटों में सुरक्षा। सत्यापित करने के लिए तैयार हैं?",
     "subtitle": "सत्यापन योग्य AI-संचालित विश्लेषण के साथ कमजोरियों से आगे रहें। Spectra Audit के साथ शुरुआत करें और मिनटों में किसी परियोजना की सुरक्षा स्थिति का निरीक्षण करें।",
-    "button": "अभी अपना मुफ्त ऑडिट शुरू करें",
+    "button": "अपना ऑडिट शुरू करें",
     "noCreditCard": "क्रेडिट कार्ड की आवश्यकता नहीं • त्वरित सेटअप",
     "trustBuilders": {
       "expertSupport": {
@@ -503,7 +501,7 @@
         },
         "riskScoring": {
           "title": "3. जोखिम स्कोरिंग",
-          "description": "Each dimension score is combined against the published weights, with the evidence behind every finding attached."
+          "description": "हर आयाम का स्कोर प्रकाशित भारांकों से मिलाकर 0 से 100 का एक सुरक्षा स्कोर बनाया जाता है।"
         }
       }
     },
@@ -588,8 +586,8 @@
       "description": "Multiple specialized AI agents coordinate across code review, economic modeling, and on-chain data, producing findings no single analyzer could surface alone."
     },
     "staticAnalysis": {
-      "title": "बायटकोड और ABI स्थैतिक विश्लेषण",
-      "description": "हमारा स्कैनर संकलित बायटकोड और ABI का सीधे निरीक्षण करता है, जो अनुबंधों के विश्लेषण की अनुमति देता है, भले ही स्रोत कोड अनुपलब्ध हो या आंशिक रूप से सत्यापित हो।"
+      "title": "सत्यापित सोर्स कोड विश्लेषण",
+      "description": "हमारा स्कैनर ब्लॉक एक्सप्लोरर पर प्रकाशित सत्यापित सोर्स कोड का विश्लेषण करता है। जिस कॉन्ट्रैक्ट का सोर्स सत्यापित नहीं है, उसे सत्यापन होने तक कोड स्कोर नहीं मिलता।"
     },
     "multiDimensional": {
       "title": "Multi-Dimensional Scoring",
@@ -679,12 +677,12 @@
     "a1": "Spectra Audit अधिकांश ऑडिट 20 मिनट या उससे कम में पूरा करता है, जबकि पारंपरिक मैनुअल ऑडिट में दिन या हफ़्ते लगते हैं।",
     "q2": "Spectra Audit किस प्रकार की कमज़ोरियाँ पहचान सकता है?",
     "a2": "Spectra Audit 15+ श्रेणियों की कमज़ोरियाँ पहचानता है, जिनमें reentrancy, overflow/underflow, एक्सेस कंट्रोल की खामियाँ और आर्थिक हमलों के तरीक़े शामिल हैं।",
-    "q3": "क्या Spectra Audit का सिक्योरिटी ऑडिट वाक़ई मुफ़्त है?",
-    "a3": "हाँ। Spectra Audit बिना क्रेडिट कार्ड के मुफ़्त, व्यापक सिक्योरिटी ऑडिट देता है। उन्नत मॉनिटरिंग के लिए प्रीमियम सुविधाएँ उपलब्ध हैं।",
+    "q3": "क्या Spectra Audit मुफ़्त है?",
+    "a3": "रिपोर्ट पढ़ना मुफ़्त है। AI ऑडिट के साथ प्रोजेक्ट लिस्ट करने का भुगतान USDC या USDT में होता है, और भुगतान से पहले कीमत दिखाई जाती है। Pro हर फ़ाइंडिंग का पूरा विवरण और सुधार मार्गदर्शन जोड़ता है।",
     "q4": "Spectra Audit के नतीजे कितने सटीक हैं?",
     "a4": "We publish no detection-rate figure, because we have not benchmarked one. What we can tell you is how the findings are produced: by AI analysis rather than by human auditors, each one rated by severity and shipped with the evidence behind it so you can check it yourself. Results are informational and do not guarantee that a project is safe.",
     "q5": "क्या Spectra Audit कई ब्लॉकचेन सपोर्ट करता है?",
-    "a5": "हाँ। Spectra Audit Ethereum, BSC, Polygon, Arbitrum, Optimism और अन्य प्रमुख EVM-संगत ब्लॉकचेन सपोर्ट करता है।"
+    "a5": "Spectra Audit फ़िलहाल Ethereum और Polygon पर स्मार्ट कॉन्ट्रैक्ट्स को सपोर्ट करता है।"
   },
   "notFound": {
     "title": "पृष्ठ नहीं मिला",

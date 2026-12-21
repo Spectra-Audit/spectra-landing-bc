@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Spectra Audit - Auditorias de Segurança Blockchain com IA",
-    "description": "Uma Pontuação de Segurança de 0 a 100, com as evidências por trás. Auditorias de IA em tempo real e verificáveis. Análise grátis em minutos, sem registo.",
+    "description": "Uma Pontuação de Segurança de 0 a 100, com as evidências por trás. Auditorias de IA verificáveis em tempo real. Ethereum e Polygon. Relatórios grátis para ler.",
     "keywords": "segurança blockchain, auditoria IA, segurança de contratos inteligentes, segurança cripto, proteção DeFi",
     "og": {
       "title": "Spectra Audit - Auditorias de Segurança Blockchain com IA",
@@ -29,7 +29,7 @@
       "languageLabel": "Idioma",
       "themeLabel": "Tema",
       "connectWithUs": "Conecte-se conosco",
-      "freeAnalysis": "Análise instantâneo gratuito • Sem registro necessário"
+      "freeAnalysis": "Relatórios públicos gratuitos • Ethereum e Polygon"
     }
   },
   "hero": {
@@ -69,12 +69,12 @@
     "page": {
       "heroTitle": "Auditorias de Segurança de Contratos Inteligentes",
       "heroSubtitle": "em Minutos, Não Semanas",
-      "heroDescription": "Análise de contratos inteligentes com IA e evidência verificável. Obtenha análise de segurança abrangente em menos de 20 minutos. Sem registro necessário.",
+      "heroDescription": "Análise de contratos inteligentes com IA e evidências verificáveis. Receba uma análise de segurança completa em menos de 20 minutos. Ler os relatórios é gratuito; listar um projeto exige entrar com uma carteira.",
       "sampleScoreBadge": "Amostra",
       "securityAuditTitle": "Auditorias Verificáveis Publicamente",
       "securityAuditSubtitle": "Metodologia transparente que você pode inspecionar, auditar e reproduzir",
       "thirdPartyAudited": "Descobertas reproduzíveis",
-      "thirdPartyAuditedDesc": "Cada descoberta é acompanhada pela evidência e raciocínio por trás dela",
+      "thirdPartyAuditedDesc": "A gravidade de cada achado é pública; os relatórios Pro acrescentam o raciocínio completo",
       "verified": "Verificável",
       "openSource": "Verificável Publicamente",
       "openSourceDesc": "A gravidade e o status de cada achado são públicos, ao lado dos dados on-chain por trás de cada pontuação",
@@ -105,8 +105,6 @@
       "scanTime": "Auditorias ≤20 Min",
       "aiPoweredAnalysis": "Análise Potenciada por IA",
       "aiPoweredAnalysisDesc": "Varredura de segurança automatizada rápida",
-      "highAccuracy": "Alta Precisão",
-      "highAccuracyDesc": "Resultados verificados por IA em que você pode confiar",
       "multiDimensional": "Multidimensional",
       "multiDimensionalDesc": "Multi-factor security scoring",
       "liveStatusTitle": "Análise de segurança abrangente",
@@ -235,7 +233,7 @@
     },
     "verifiable": {
       "title": "Evidências Verificáveis",
-      "description": "Every finding includes the reasoning, source data, and reproducible evidence behind it. See exactly how each issue was identified. No black boxes.",
+      "description": "Cada achado é listado com tipo, gravidade e status, ao lado dos dados on-chain por trás de cada pontuação. Os relatórios Pro acrescentam o raciocínio completo e a orientação de correção.",
       "metric": "Metodologia totalmente transparente",
       "detail": "Descobertas verificáveis com base em dados on-chain"
     },
@@ -247,10 +245,10 @@
     },
     "trustIndicators": {
       "monitoring": "Análise Sob Demanda",
-      "zeroFalsePositives": "Detecção de Alta Precisão",
+      "zeroFalsePositives": "Achados classificados por gravidade",
       "uptime": "Infraestrutura de Alta Disponibilidade",
       "monitoringDesc": "Análise por IA no envio",
-      "zeroFalsePositivesDesc": "Precisão verificada por IA",
+      "zeroFalsePositivesDesc": "Cada achado classificado de informativo a crítico",
       "uptimeDesc": "Infraestrutura de alta disponibilidade"
     },
     "lossPrevention": "Detecção avançada de ameaças para protocolos DeFi"
@@ -271,7 +269,7 @@
   "cta": {
     "title": "Segurança em minutos. Pronto para verificar?",
     "subtitle": "Antecipe-se às vulnerabilidades com análise verificável impulsionada por IA. Comece com Spectra Audit e inspecione a postura de segurança de um projeto em minutos.",
-    "button": "Comece Sua Auditoria Gratuita Agora",
+    "button": "Comece sua auditoria",
     "noCreditCard": "Não requer cartão de crédito • Configuração rápida",
     "trustBuilders": {
       "expertSupport": {
@@ -503,7 +501,7 @@
         },
         "riskScoring": {
           "title": "3. Pontuação de Risco",
-          "description": "Each dimension score is combined against the published weights, with the evidence behind every finding attached."
+          "description": "As pontuações de cada dimensão são combinadas pelos pesos publicados em uma única pontuação de segurança de 0 a 100."
         }
       }
     },
@@ -588,8 +586,8 @@
       "description": "Multiple specialized AI agents coordinate across code review, economic modeling, and on-chain data, producing findings no single analyzer could surface alone."
     },
     "staticAnalysis": {
-      "title": "Análise Estática de Bytecode e ABI",
-      "description": "Nosso scanner inspeciona o bytecode compilado e os ABIs diretamente, permitindo a análise de contratos mesmo quando o código fonte não está disponível ou está apenas parcialmente verificado."
+      "title": "Análise do código-fonte verificado",
+      "description": "Nosso scanner analisa o código-fonte verificado publicado no explorador de blocos. Um contrato sem código-fonte verificado não recebe pontuação de código até que ele seja verificado."
     },
     "multiDimensional": {
       "title": "Multi-Dimensional Scoring",
@@ -679,12 +677,12 @@
     "a1": "A Spectra Audit conclui a maioria das auditorias em 20 minutos ou menos, em vez dos dias ou semanas de uma auditoria manual tradicional.",
     "q2": "Que tipos de vulnerabilidades a Spectra Audit detecta?",
     "a2": "A Spectra Audit detecta mais de 15 categorias de vulnerabilidades, incluindo reentrancy, overflow/underflow, falhas de controle de acesso e vetores de ataque econômico.",
-    "q3": "A auditoria de segurança da Spectra Audit é realmente gratuita?",
-    "a3": "Sim. A Spectra Audit oferece auditorias de segurança completas e gratuitas, sem cartão de crédito. Recursos premium estão disponíveis para monitoramento avançado.",
+    "q3": "O Spectra Audit é gratuito?",
+    "a3": "Ler os relatórios é gratuito. Listar um projeto com auditoria de IA é pago em USDC ou USDT, e o preço é exibido antes do pagamento. O Pro acrescenta os detalhes completos e a orientação de correção de cada achado.",
     "q4": "Quão precisos são os resultados da Spectra Audit?",
     "a4": "We publish no detection-rate figure, because we have not benchmarked one. What we can tell you is how the findings are produced: by AI analysis rather than by human auditors, each one rated by severity and shipped with the evidence behind it so you can check it yourself. Results are informational and do not guarantee that a project is safe.",
     "q5": "A Spectra Audit suporta várias blockchains?",
-    "a5": "Sim. A Spectra Audit suporta Ethereum, BSC, Polygon, Arbitrum, Optimism e outras blockchains compatíveis com EVM."
+    "a5": "O Spectra Audit atualmente oferece suporte a contratos inteligentes em Ethereum e Polygon."
   },
   "notFound": {
     "title": "Página não encontrada",

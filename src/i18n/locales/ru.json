@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Spectra Audit - Аудит безопасности блокчейна с ИИ",
-    "description": "Оценка безопасности от 0 до 100 — вместе с доказательствами. Проверяемые ИИ-аудиты в реальном времени. Бесплатный анализ контрактов за минуты, без регистрации.",
+    "description": "Оценка безопасности от 0 до 100 — вместе с доказательствами. Проверяемые ИИ-аудиты в реальном времени. Ethereum и Polygon. Отчёты читаются бесплатно.",
     "keywords": "безопасность блокчейна, аудит ИИ, безопасность смарт-контрактов, крипто-безопасность, защита DeFi",
     "og": {
       "title": "Spectra Audit - Аудит безопасности блокчейна с ИИ",
@@ -29,7 +29,7 @@
       "languageLabel": "Язык",
       "themeLabel": "Тема",
       "connectWithUs": "Свяжитесь с нами",
-      "freeAnalysis": "Бесплатный мгновенный анализ • Регистрация не требуется"
+      "freeAnalysis": "Бесплатные публичные отчёты • Ethereum и Polygon"
     }
   },
   "hero": {
@@ -69,12 +69,12 @@
     "page": {
       "heroTitle": "Аудиты безопасности смарт-контрактов",
       "heroSubtitle": "за минуты, а не недели",
-      "heroDescription": "Анализ смарт-контрактов на основе ИИ с проверяемыми доказательствами. Получайте комплексный анализ безопасности менее чем за 20 минут. Регистрация не требуется.",
+      "heroDescription": "ИИ-анализ смарт-контрактов с проверяемыми доказательствами. Полный анализ безопасности менее чем за 20 минут. Читать отчёты можно бесплатно; чтобы добавить проект, нужно войти через кошелёк.",
       "sampleScoreBadge": "Пример",
       "securityAuditTitle": "Публично проверяемые аудиты",
       "securityAuditSubtitle": "Прозрачная методология, которую вы можете инспектировать, аудировать и воспроизводить",
       "thirdPartyAudited": "Воспроизводимые обнаружения",
-      "thirdPartyAuditedDesc": "Каждое обнаружение сопровождается доказательствами и обоснованием",
+      "thirdPartyAuditedDesc": "Серьёзность каждой находки публична; отчёты Pro добавляют полное обоснование",
       "verified": "Проверяемый",
       "openSource": "Публично проверяемо",
       "openSourceDesc": "Серьёзность и статус каждой находки открыты всем, рядом с ончейн-данными, на которых строится каждая оценка",
@@ -105,8 +105,6 @@
       "scanTime": "Аудиты ≤20 мин",
       "aiPoweredAnalysis": "ИИ-анализ",
       "aiPoweredAnalysisDesc": "Быстрое автоматизированное сканирование безопасности",
-      "highAccuracy": "Высокая точность",
-      "highAccuracyDesc": "Проверенные ИИ результаты, которым можно доверять",
       "multiDimensional": "Многомерный",
       "multiDimensionalDesc": "Multi-factor security scoring",
       "liveStatusTitle": "Комплексный анализ безопасности",
@@ -235,7 +233,7 @@
     },
     "verifiable": {
       "title": "Проверяемые доказательства",
-      "description": "Every finding includes the reasoning, source data, and reproducible evidence behind it. See exactly how each issue was identified. No black boxes.",
+      "description": "Каждая находка указана с типом, серьёзностью и статусом рядом с ончейн-данными, на которых основана каждая оценка. Отчёты Pro добавляют полное обоснование и рекомендации по исправлению.",
       "metric": "Полностью прозрачная методология",
       "detail": "Обнаружения проверяемы по данным on-chain"
     },
@@ -247,10 +245,10 @@
     },
     "trustIndicators": {
       "monitoring": "Анализ по запросу",
-      "zeroFalsePositives": "Высокоточное обнаружение",
+      "zeroFalsePositives": "Находки с оценкой серьёзности",
       "uptime": "Высокодоступная инфраструктура",
       "monitoringDesc": "Анализ с помощью ИИ при отправке",
-      "zeroFalsePositivesDesc": "Точность, проверенная ИИ",
+      "zeroFalsePositivesDesc": "Каждая находка оценена от информационной до критической",
       "uptimeDesc": "Высокодоступная инфраструктура"
     },
     "lossPrevention": "Расширенное обнаружение угроз для DeFi-протоколов"
@@ -271,7 +269,7 @@
   "cta": {
     "title": "Безопасность за минуты. Готовы проверить?",
     "subtitle": "Опережайте уязвимости с проверяемым анализом на основе ИИ. Начните с Spectra Audit и проверьте безопасность проекта за минуты.",
-    "button": "Начните свой бесплатный аудит прямо сейчас",
+    "button": "Начать аудит",
     "noCreditCard": "Не требуется кредитная карта • Быстрая настройка",
     "trustBuilders": {
       "expertSupport": {
@@ -503,7 +501,7 @@
         },
         "riskScoring": {
           "title": "3. Оценка рисков",
-          "description": "Each dimension score is combined against the published weights, with the evidence behind every finding attached."
+          "description": "Оценки по каждому измерению объединяются по опубликованным весам в единую оценку безопасности от 0 до 100."
         }
       }
     },
@@ -588,8 +586,8 @@
       "description": "Multiple specialized AI agents coordinate across code review, economic modeling, and on-chain data, producing findings no single analyzer could surface alone."
     },
     "staticAnalysis": {
-      "title": "Статический анализ байт-кода и ABI",
-      "description": "Наш сканер инспектирует скомпилированный байт-код и ABI напрямую, что позволяет анализировать контракты даже когда исходный код недоступен или верифицирован лишь частично."
+      "title": "Анализ верифицированного исходного кода",
+      "description": "Наш сканер анализирует верифицированный исходный код, опубликованный в обозревателе блоков. Контракт без верифицированного кода не получает оценку кода, пока код не будет верифицирован."
     },
     "multiDimensional": {
       "title": "Multi-Dimensional Scoring",
@@ -679,12 +677,12 @@
     "a1": "Spectra Audit завершает большинство аудитов за 20 минут или быстрее — вместо дней или недель традиционного ручного аудита.",
     "q2": "Какие типы уязвимостей обнаруживает Spectra Audit?",
     "a2": "Spectra Audit обнаруживает более 15 категорий уязвимостей, включая reentrancy, переполнения (overflow/underflow), ошибки контроля доступа и экономические векторы атак.",
-    "q3": "Аудит безопасности Spectra Audit действительно бесплатный?",
-    "a3": "Да. Spectra Audit предоставляет бесплатные комплексные аудиты безопасности без банковской карты. Премиум-функции доступны для расширенного мониторинга.",
+    "q3": "Spectra Audit бесплатен?",
+    "a3": "Читать отчёты можно бесплатно. Добавление проекта с ИИ-аудитом оплачивается в USDC или USDT, цена показывается до оплаты. Pro добавляет полные сведения и рекомендации по исправлению для каждой находки.",
     "q4": "Насколько точны результаты Spectra Audit?",
     "a4": "We publish no detection-rate figure, because we have not benchmarked one. What we can tell you is how the findings are produced: by AI analysis rather than by human auditors, each one rated by severity and shipped with the evidence behind it so you can check it yourself. Results are informational and do not guarantee that a project is safe.",
     "q5": "Поддерживает ли Spectra Audit несколько блокчейнов?",
-    "a5": "Да. Spectra Audit поддерживает Ethereum, BSC, Polygon, Arbitrum, Optimism и другие основные EVM-совместимые блокчейны."
+    "a5": "Сейчас Spectra Audit поддерживает смарт-контракты в Ethereum и Polygon."
   },
   "notFound": {
     "title": "Страница не найдена",

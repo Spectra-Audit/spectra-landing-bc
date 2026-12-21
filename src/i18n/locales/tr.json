@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Spectra Audit - AI Destekli Blockchain Güvenlik Denetimleri",
-    "description": "0 ile 100 arasında tek bir Güvenlik Puanı ve arkasındaki kanıtlar. Doğrulanabilir, gerçek zamanlı AI denetimleri. Dakikalar içinde ücretsiz analiz, kayıt yok.",
+    "description": "0 ile 100 arasında tek bir Güvenlik Puanı ve arkasındaki kanıtlar. Doğrulanabilir, gerçek zamanlı AI denetimleri. Ethereum ve Polygon. Raporlar ücretsiz.",
     "keywords": "blockchain güvenliği, AI denetimi, akıllı sözleşme güvenliği, kripto güvenliği, DeFi koruması",
     "og": {
       "title": "Spectra Audit - AI Destekli Blockchain Güvenlik Denetimleri",
@@ -29,7 +29,7 @@
       "languageLabel": "Dil",
       "themeLabel": "Tema",
       "connectWithUs": "Bizimle iletişime geçin",
-      "freeAnalysis": "Ücretsiz anlık analiz • Kayıt gerekmez"
+      "freeAnalysis": "Ücretsiz herkese açık raporlar • Ethereum ve Polygon"
     }
   },
   "hero": {
@@ -69,12 +69,12 @@
     "page": {
       "heroTitle": "Akıllı Sözleşme Güvenlik Denetimleri",
       "heroSubtitle": "dakikalar içinde, haftalar değil",
-      "heroDescription": "Doğrulanabilir kanıtlarla AI destekli akıllı sözleşme analizi. 20 dakikanın altında kapsamlı güvenlik analizi alın. Kayıt gerekmez.",
+      "heroDescription": "Doğrulanabilir kanıtlarla yapay zekâ destekli akıllı sözleşme analizi. 20 dakikadan kısa sürede tam güvenlik analizi alın. Raporları okumak ücretsizdir; proje listelemek için cüzdanla giriş yapmanız gerekir.",
       "sampleScoreBadge": "Örnek",
       "securityAuditTitle": "Herkese Açık Şekilde Doğrulanabilir Denetimler",
       "securityAuditSubtitle": "İnceleyebileceğiniz, denetleyebileceğiniz ve yeniden üretebileceğiniz şeffaf metodoloji",
       "thirdPartyAudited": "Yeniden üretilebilir bulgular",
-      "thirdPartyAuditedDesc": "Her bulgu, arkasındaki kanıt ve gerekçeyle birlikte gelir",
+      "thirdPartyAuditedDesc": "Her bulgunun önem derecesi herkese açıktır; Pro raporlar gerekçenin tamamını ekler",
       "verified": "Doğrulanabilir",
       "openSource": "Herkese Açık Şekilde Doğrulanabilir",
       "openSourceDesc": "Her bulgunun önem derecesi ve durumu, her puanın dayandığı zincir üstü verilerle birlikte herkese açıktır",
@@ -105,8 +105,6 @@
       "scanTime": "≤20 Dakika Denetimler",
       "aiPoweredAnalysis": "AI Destekli Analiz",
       "aiPoweredAnalysisDesc": "Hızlı, otomatik güvenlik taraması",
-      "highAccuracy": "Yüksek Doğruluk",
-      "highAccuracyDesc": "Güvenebileceğiniz AI doğrulanmış sonuçlar",
       "multiDimensional": "Çok Boyutlu",
       "multiDimensionalDesc": "Multi-factor security scoring",
       "liveStatusTitle": "Kapsamlı güvenlik analizi",
@@ -235,7 +233,7 @@
     },
     "verifiable": {
       "title": "Doğrulanabilir Kanıtlar",
-      "description": "Every finding includes the reasoning, source data, and reproducible evidence behind it. See exactly how each issue was identified. No black boxes.",
+      "description": "Her bulgu türü, önem derecesi ve durumuyla, her puanın dayandığı zincir üstü verilerin yanında listelenir. Pro raporlar her bulgunun tam gerekçesini ve düzeltme rehberini ekler.",
       "metric": "Tamamen şeffaf metodoloji",
       "detail": "Bulgular zincir üstü verilere karşı doğrulanabilir"
     },
@@ -247,10 +245,10 @@
     },
     "trustIndicators": {
       "monitoring": "Talep Üzerine Analiz",
-      "zeroFalsePositives": "Yüksek Hassasiyetli Tespit",
+      "zeroFalsePositives": "Önem derecesine göre bulgular",
       "uptime": "Yüksek Erişilebilirlik Altyapısı",
       "monitoringDesc": "Gönderimde AI destekli analiz",
-      "zeroFalsePositivesDesc": "AI ile doğrulanmış doğruluk",
+      "zeroFalsePositivesDesc": "Her bulgu bilgilendirmeden kritiğe kadar derecelendirilir",
       "uptimeDesc": "Yüksek kullanılabilirlikli altyapı"
     },
     "lossPrevention": "DeFi protokolleri için gelişmiş tehdit tespiti"
@@ -271,7 +269,7 @@
   "cta": {
     "title": "Dakikalar içinde güvenlik. Doğrulamaya hazır mısınız?",
     "subtitle": "Doğrulanabilir AI destekli analizle açıkların önünde olun. Spectra Audit ile başlayın ve bir projenin güvenlik durumunu dakikalar içinde inceleyin.",
-    "button": "Ücretsiz Denetiminizi Şimdi Başlatın",
+    "button": "Denetiminizi başlatın",
     "noCreditCard": "Kredi kartı gerekmez • Hızlı kurulum",
     "trustBuilders": {
       "expertSupport": {
@@ -503,7 +501,7 @@
         },
         "riskScoring": {
           "title": "3. Risk Skorlaması",
-          "description": "Each dimension score is combined against the published weights, with the evidence behind every finding attached."
+          "description": "Her boyutun puanı, yayımlanan ağırlıklarla 0'dan 100'e tek bir Güvenlik Puanında birleştirilir."
         }
       }
     },
@@ -588,8 +586,8 @@
       "description": "Multiple specialized AI agents coordinate across code review, economic modeling, and on-chain data, producing findings no single analyzer could surface alone."
     },
     "staticAnalysis": {
-      "title": "Bytecode ve ABI Statik Analizi",
-      "description": "Tarayıcımız, derlenmiş bytecode'u ve ABI'ları doğrudan inceler ve kaynak kodu mevcut olmasa veya kısmen doğrulanmış olsa bile sözleşmelerin analizine olanak tanır."
+      "title": "Doğrulanmış Kaynak Kod Analizi",
+      "description": "Tarayıcımız, blok gezgininde yayımlanan doğrulanmış kaynak kodu analiz eder. Kaynak kodu doğrulanmamış bir sözleşme, doğrulanana kadar kod puanı almaz."
     },
     "multiDimensional": {
       "title": "Multi-Dimensional Scoring",
@@ -679,12 +677,12 @@
     "a1": "Spectra Audit çoğu denetimi 20 dakika veya daha kısa sürede tamamlar; geleneksel manuel denetimler ise günler hatta haftalar sürer.",
     "q2": "Spectra Audit hangi tür güvenlik açıklarını tespit edebilir?",
     "a2": "Spectra Audit; reentrancy, taşma (overflow/underflow), erişim kontrolü sorunları ve ekonomik saldırı vektörleri dahil 15'ten fazla güvenlik açığı kategorisini tespit eder.",
-    "q3": "Spectra Audit'in güvenlik denetimi gerçekten ücretsiz mi?",
-    "a3": "Evet. Spectra Audit, kredi kartı gerektirmeden ücretsiz kapsamlı güvenlik denetimleri sunar. Gelişmiş izleme için premium özellikler mevcuttur.",
+    "q3": "Spectra Audit ücretsiz mi?",
+    "a3": "Raporları okumak ücretsizdir. Yapay zekâ denetimli proje listeleme USDC veya USDT ile ödenir ve fiyat ödemeden önce gösterilir. Pro, her bulgunun tüm ayrıntılarını ve düzeltme rehberini ekler.",
     "q4": "Spectra Audit'in bulguları ne kadar doğru?",
     "a4": "We publish no detection-rate figure, because we have not benchmarked one. What we can tell you is how the findings are produced: by AI analysis rather than by human auditors, each one rated by severity and shipped with the evidence behind it so you can check it yourself. Results are informational and do not guarantee that a project is safe.",
     "q5": "Spectra Audit birden fazla blokzinciri destekliyor mu?",
-    "a5": "Evet. Spectra Audit; Ethereum, BSC, Polygon, Arbitrum, Optimism ve diğer büyük EVM uyumlu blokzincirleri destekler."
+    "a5": "Spectra Audit şu anda Ethereum ve Polygon üzerindeki akıllı sözleşmeleri destekler."
   },
   "notFound": {
     "title": "Sayfa bulunamadı",

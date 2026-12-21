@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Spectra Audit - AIによるブロックチェーンセキュリティ監査",
-    "description": "0〜100のセキュリティスコアと、その根拠となる証拠を提示。検証可能なリアルタイムAI監査。スマートコントラクトを数分で無料分析、登録不要。",
+    "description": "0〜100のセキュリティスコアと、その根拠となる証拠を提示。検証可能なリアルタイムAI監査。Ethereum と Polygon に対応。レポートは無料で閲覧できます。",
     "keywords": "ブロックチェーンセキュリティ, AI監査, スマートコントラクトセキュリティ, 暗号資産セキュリティ, DeFi保護",
     "og": {
       "title": "Spectra Audit - AIによるブロックチェーンセキュリティ監査",
@@ -29,7 +29,7 @@
       "languageLabel": "言語",
       "themeLabel": "テーマ",
       "connectWithUs": "私たちとつながる",
-      "freeAnalysis": "無料即時分析 • 登録不要"
+      "freeAnalysis": "無料の公開レポート • Ethereum と Polygon"
     }
   },
   "hero": {
@@ -69,12 +69,12 @@
     "page": {
       "heroTitle": "スマートコントラクトセキュリティ監査",
       "heroSubtitle": "数分で、数週間ではなく",
-      "heroDescription": "検証可能なエビデンス付きのAI駆動スマートコントラクト分析。20分以内に包括的なセキュリティ分析を取得。登録不要。",
+      "heroDescription": "検証可能なエビデンス付きの AI スマートコントラクト分析。20 分以内に完全なセキュリティ分析を取得できます。レポートの閲覧は無料で、プロジェクトの掲載にはウォレットでのサインインが必要です。",
       "sampleScoreBadge": "サンプル",
       "securityAuditTitle": "公開検証可能な監査",
       "securityAuditSubtitle": "検査、監査、再現が可能な透明性のある方法論",
       "thirdPartyAudited": "再現可能な発見",
-      "thirdPartyAuditedDesc": "すべての発見には、その根拠となる証拠と推論が付随します",
+      "thirdPartyAuditedDesc": "各検出結果の深刻度は公開されており、Pro レポートでは詳細な根拠が加わります",
       "verified": "検証可能",
       "openSource": "公開検証可能",
       "openSourceDesc": "各検出事項の深刻度とステータスは、各スコアの根拠となるオンチェーンデータとともに公開されています",
@@ -105,8 +105,6 @@
       "scanTime": "≤20分監査",
       "aiPoweredAnalysis": "AI駆動分析",
       "aiPoweredAnalysisDesc": "高速、自動化されたセキュリティスキャン",
-      "highAccuracy": "高精度",
-      "highAccuracyDesc": "信頼できるAI検証結果",
       "multiDimensional": "多次元",
       "multiDimensionalDesc": "Multi-factor security scoring",
       "liveStatusTitle": "包括的なセキュリティ分析",
@@ -235,7 +233,7 @@
     },
     "verifiable": {
       "title": "検証可能な証拠",
-      "description": "Every finding includes the reasoning, source data, and reproducible evidence behind it. See exactly how each issue was identified. No black boxes.",
+      "description": "各検出結果は種類・深刻度・ステータスとともに、各スコアの根拠となるオンチェーンデータの横に表示されます。Pro レポートでは各検出結果の詳細な根拠と修正ガイダンスが加わります。",
       "metric": "完全に透明な方法論",
       "detail": "オンチェーンデータと照合して検証可能な発見"
     },
@@ -247,10 +245,10 @@
     },
     "trustIndicators": {
       "monitoring": "オンデマンド分析",
-      "zeroFalsePositives": "高精度な検出",
+      "zeroFalsePositives": "深刻度で評価された検出結果",
       "uptime": "高可用性インフラストラクチャ",
       "monitoringDesc": "提出時にAIで分析",
-      "zeroFalsePositivesDesc": "AIで検証された精度",
+      "zeroFalsePositivesDesc": "すべての検出結果を情報レベルから重大まで評価",
       "uptimeDesc": "高可用性インフラ"
     },
     "lossPrevention": "DeFiプロトコル向けの高度な脅威検出"
@@ -271,7 +269,7 @@
   "cta": {
     "title": "セキュリティを数分で。検証の準備はいいですか？",
     "subtitle": "検証可能なAI駆動分析で脆弱性に先手を打ちましょう。Spectra Auditを始めて、プロジェクトのセキュリティ姿勢を数分で検査してください。",
-    "button": "今すぐ無料監査を開始",
+    "button": "監査を始める",
     "noCreditCard": "クレジットカード不要 • クイック設定",
     "trustBuilders": {
       "expertSupport": {
@@ -503,7 +501,7 @@
         },
         "riskScoring": {
           "title": "3. リスクスコアリング",
-          "description": "Each dimension score is combined against the published weights, with the evidence behind every finding attached."
+          "description": "各ディメンションのスコアは、公開されている重みで 0〜100 の単一のセキュリティスコアにまとめられます。"
         }
       }
     },
@@ -588,8 +586,8 @@
       "description": "Multiple specialized AI agents coordinate across code review, economic modeling, and on-chain data, producing findings no single analyzer could surface alone."
     },
     "staticAnalysis": {
-      "title": "バイトコード & ABI静的分析",
-      "description": "スキャナーはコンパイル済みバイトコードとABIを直接検査するため、ソースコードが利用できない場合や部分的にしか検証されていない場合でもコントラクトを分析できます。"
+      "title": "検証済みソースコードの分析",
+      "description": "当社のスキャナーは、ブロックエクスプローラーで公開されている検証済みソースコードを分析します。ソースが検証されていないコントラクトは、検証されるまでコードスコアが付きません。"
     },
     "multiDimensional": {
       "title": "Multi-Dimensional Scoring",
@@ -679,12 +677,12 @@
     "a1": "Spectra Audit はほとんどの監査を20分以内に完了します。従来の手動監査では数日から数週間かかります。",
     "q2": "Spectra Audit はどのような脆弱性を検出できますか？",
     "a2": "リエントランシー、オーバーフロー/アンダーフロー、アクセス制御の不備、経済的攻撃ベクトルなど、15以上のカテゴリーの脆弱性を検出します。",
-    "q3": "Spectra Audit のセキュリティ監査は本当に無料ですか？",
-    "a3": "はい。クレジットカード不要で、包括的なセキュリティ監査を無料で提供しています。高度なモニタリング向けのプレミアム機能もあります。",
+    "q3": "Spectra Audit は無料ですか？",
+    "a3": "レポートの閲覧は無料です。AI 監査付きのプロジェクト掲載は USDC または USDT で支払い、価格は支払い前に表示されます。Pro では各検出結果の詳細と修正ガイダンスが加わります。",
     "q4": "Spectra Audit の検出結果はどの程度正確ですか？",
     "a4": "We publish no detection-rate figure, because we have not benchmarked one. What we can tell you is how the findings are produced: by AI analysis rather than by human auditors, each one rated by severity and shipped with the evidence behind it so you can check it yourself. Results are informational and do not guarantee that a project is safe.",
     "q5": "Spectra Audit は複数のブロックチェーンに対応していますか？",
-    "a5": "はい。Ethereum、BSC、Polygon、Arbitrum、Optimism などの主要な EVM 互換チェーンに対応しています。"
+    "a5": "Spectra Audit は現在、Ethereum と Polygon のスマートコントラクトに対応しています。"
   },
   "notFound": {
     "title": "ページが見つかりません",

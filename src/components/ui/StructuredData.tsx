@@ -204,7 +204,9 @@ export const createSoftwareSchema = (): SoftwareApplicationSchema => ({
     '@type': 'Offer',
     price: '0',
     priceCurrency: 'USD',
-    description: 'Free AI-powered security analysis with comprehensive vulnerability detection'
+    // Price 0 is reading reports. Listing a project with an AI audit is
+    // paid, so the description must not call the analysis itself free.
+    description: 'Public security reports are free to read. Listing a project with an AI audit is paid.'
   },
   provider: {
     '@type': 'Organization',

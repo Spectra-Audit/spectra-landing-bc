@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Spectra Audit - AI 驱动的智能合约安全审计平台",
-    "description": "0 到 100 的安全评分，并附上背后的证据。可验证的实时 AI 审计。几分钟内免费分析智能合约，无需注册。",
+    "description": "0 到 100 的安全评分，并附上背后的证据。可验证的实时 AI 审计。支持以太坊和 Polygon，报告可免费阅读。",
     "keywords": "区块链安全, 人工智能审计, 智能合约安全, 加密货币安全, DeFi 安全",
     "og": {
       "title": "Spectra Audit - AI 驱动的智能合约安全审计",
@@ -29,7 +29,7 @@
       "languageLabel": "语言",
       "themeLabel": "主题",
       "connectWithUs": "联系我们",
-      "freeAnalysis": "免费即时分析 • 无需注册"
+      "freeAnalysis": "免费公开报告 • 以太坊和 Polygon"
     }
   },
   "hero": {
@@ -69,12 +69,12 @@
     "page": {
       "heroTitle": "智能合约安全审计",
       "heroSubtitle": "分钟级完成，而非数周",
-      "heroDescription": "AI 驱动的智能合约分析，附带可验证的证据。20分钟内获取全面的安全分析。无需注册。",
+      "heroDescription": "由 AI 驱动的智能合约分析，提供可验证的证据。20 分钟内获得完整的安全分析。阅读报告免费；上架项目需要用钱包登录。",
       "sampleScoreBadge": "示例",
       "securityAuditTitle": "可公开验证的审计",
       "securityAuditSubtitle": "透明的方法论，您可以检查、审计和复现",
       "thirdPartyAudited": "可复现的发现",
-      "thirdPartyAuditedDesc": "每个发现都附有支撑证据和推理过程",
+      "thirdPartyAuditedDesc": "每项发现的严重程度都是公开的；Pro 报告提供完整的推理依据",
       "verified": "可验证",
       "openSource": "可公开验证",
       "openSourceDesc": "每项发现的严重程度和状态均公开，并附有每个评分所依据的链上数据",
@@ -105,8 +105,6 @@
       "scanTime": "≤20 分钟审计",
       "aiPoweredAnalysis": "AI 驱动分析",
       "aiPoweredAnalysisDesc": "快速、自动化的安全扫描",
-      "highAccuracy": "高精度",
-      "highAccuracyDesc": "您可以信赖的 AI 验证结果",
       "multiDimensional": "多维",
       "multiDimensionalDesc": "Multi-factor security scoring",
       "liveStatusTitle": "全面安全分析",
@@ -235,7 +233,7 @@
     },
     "verifiable": {
       "title": "可验证的证据",
-      "description": "Every finding includes the reasoning, source data, and reproducible evidence behind it. See exactly how each issue was identified. No black boxes.",
+      "description": "每项发现都列出其类型、严重程度和状态，并附上每个评分背后的链上数据。Pro 报告提供每项发现的完整推理和修复指导。",
       "metric": "完全透明的方法论",
       "detail": "发现可基于链上数据进行验证"
     },
@@ -247,10 +245,10 @@
     },
     "trustIndicators": {
       "monitoring": "按需分析",
-      "zeroFalsePositives": "高精度检测",
+      "zeroFalsePositives": "按严重程度分级的发现",
       "uptime": "高可用性基础设施",
       "monitoringDesc": "提交时进行 AI 分析",
-      "zeroFalsePositivesDesc": "AI 验证的准确性",
+      "zeroFalsePositivesDesc": "每项发现从信息级到严重级分级",
       "uptimeDesc": "高可用基础设施"
     },
     "lossPrevention": "DeFi 协议的高级威胁检测"
@@ -271,7 +269,7 @@
   "cta": {
     "title": "安全审计，仅需数分钟。准备好亲自验证了吗？",
     "subtitle": "通过 AI 驱动的可验证分析抢先一步发现漏洞。立即开始使用 Spectra Audit，几分钟内检查一个项目的安全状况。",
-    "button": "立即开始免费审计",
+    "button": "开始审计",
     "noCreditCard": "无需信用卡 • 快速设置",
     "trustBuilders": {
       "expertSupport": {
@@ -503,7 +501,7 @@
         },
         "riskScoring": {
           "title": "3. 风险评分",
-          "description": "Each dimension score is combined against the published weights, with the evidence behind every finding attached."
+          "description": "各维度的评分按公布的权重合并为一个 0 到 100 的安全评分。"
         }
       }
     },
@@ -588,8 +586,8 @@
       "description": "Multiple specialized AI agents coordinate across code review, economic modeling, and on-chain data, producing findings no single analyzer could surface alone."
     },
     "staticAnalysis": {
-      "title": "字节码与 ABI 静态分析",
-      "description": "我们的扫描器直接检查编译后的字节码和 ABI，即使在源代码不可用或仅部分验证时，也能分析合约。"
+      "title": "已验证源代码分析",
+      "description": "我们的扫描器分析在区块浏览器上公开的已验证源代码。没有已验证源代码的合约在源代码验证前不会获得代码评分。"
     },
     "multiDimensional": {
       "title": "Multi-Dimensional Scoring",
@@ -679,12 +677,12 @@
     "a1": "Spectra Audit 大多数审计可在 20 分钟内完成，而传统人工审计通常需要数天甚至数周。",
     "q2": "Spectra Audit 能检测哪些类型的漏洞？",
     "a2": "Spectra Audit 可检测 15 类以上的漏洞，包括重入攻击、上溢/下溢、访问控制缺陷以及经济攻击向量。",
-    "q3": "Spectra Audit 的安全审计真的免费吗？",
-    "a3": "是的。Spectra Audit 提供免费的全面安全审计，无需信用卡。高级监控功能可通过付费方案获得。",
+    "q3": "Spectra Audit 免费吗？",
+    "a3": "阅读报告免费。上架带 AI 审计的项目需用 USDC 或 USDT 付款，付款前会显示价格。Pro 提供每项发现的完整详情和修复指导。",
     "q4": "Spectra Audit 的检测结果有多准确？",
     "a4": "We publish no detection-rate figure, because we have not benchmarked one. What we can tell you is how the findings are produced: by AI analysis rather than by human auditors, each one rated by severity and shipped with the evidence behind it so you can check it yourself. Results are informational and do not guarantee that a project is safe.",
     "q5": "Spectra Audit 支持多条区块链吗？",
-    "a5": "支持。Spectra Audit 支持以太坊、BSC、Polygon、Arbitrum、Optimism 以及其他主流 EVM 兼容链。"
+    "a5": "Spectra Audit 目前支持以太坊和 Polygon 上的智能合约。"
   },
   "notFound": {
     "title": "页面未找到",
