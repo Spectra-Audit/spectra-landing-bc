@@ -105,8 +105,6 @@
       "scanTime": "≤20-मिनट ऑडिट",
       "aiPoweredAnalysis": "AI-संचालित विश्लेषण",
       "aiPoweredAnalysisDesc": "तेज़, स्वचालित सुरक्षा स्कैनिंग",
-      "highAccuracy": "उच्च सटीकता",
-      "highAccuracyDesc": "AI-सत्यापित परिणाम जिन पर आप भरोसा कर सकते हैं",
       "multiDimensional": "बहु-आयामी",
       "multiDimensionalDesc": "Multi-factor security scoring",
       "liveStatusTitle": "व्यापक सुरक्षा विश्लेषण",

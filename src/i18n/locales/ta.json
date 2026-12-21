@@ -105,8 +105,6 @@
       "scanTime": "≤20-நிமிட தணிக்கைகள்",
       "aiPoweredAnalysis": "AI-இயக்கப்படும் பகுப்பாய்வு",
       "aiPoweredAnalysisDesc": "வேகமான, தானியங்கி பாதுகாப்பு ஸ்கேனிங்",
-      "highAccuracy": "உயர் துல்லியம்",
-      "highAccuracyDesc": "நீங்கள் நம்பக்கூடிய AI-சரிபார்க்கப்பட்ட முடிவுகள்",
       "multiDimensional": "பல பரிமாண",
       "multiDimensionalDesc": "Multi-factor security scoring",
       "liveStatusTitle": "விரிவான பாதுகாப்பு பகுப்பாய்வு",

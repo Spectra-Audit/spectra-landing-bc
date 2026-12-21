@@ -105,8 +105,6 @@
       "scanTime": "≤20分監査",
       "aiPoweredAnalysis": "AI駆動分析",
       "aiPoweredAnalysisDesc": "高速、自動化されたセキュリティスキャン",
-      "highAccuracy": "高精度",
-      "highAccuracyDesc": "信頼できるAI検証結果",
       "multiDimensional": "多次元",
       "multiDimensionalDesc": "Multi-factor security scoring",
       "liveStatusTitle": "包括的なセキュリティ分析",

@@ -105,8 +105,6 @@
       "scanTime": "≤20 分钟审计",
       "aiPoweredAnalysis": "AI 驱动分析",
       "aiPoweredAnalysisDesc": "快速、自动化的安全扫描",
-      "highAccuracy": "高精度",
-      "highAccuracyDesc": "您可以信赖的 AI 验证结果",
       "multiDimensional": "多维",
       "multiDimensionalDesc": "Multi-factor security scoring",
       "liveStatusTitle": "全面安全分析",

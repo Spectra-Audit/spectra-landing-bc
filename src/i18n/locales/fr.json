@@ -105,8 +105,6 @@
       "scanTime": "Audits ≤20 Min",
       "aiPoweredAnalysis": "Analyse Alimentée par IA",
       "aiPoweredAnalysisDesc": "Analyse de sécurité automatisée rapide",
-      "highAccuracy": "Haute Précision",
-      "highAccuracyDesc": "Résultats vérifiés par IA auxquels vous pouvez faire confiance",
       "multiDimensional": "Multidimensionnel",
       "multiDimensionalDesc": "Multi-factor security scoring",
       "liveStatusTitle": "Analyse de sécurité complète",

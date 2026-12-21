@@ -105,8 +105,6 @@
       "scanTime": "≤20분 감사",
       "aiPoweredAnalysis": "AI 기반 분석",
       "aiPoweredAnalysisDesc": "빠른 자동화된 보안 스캔",
-      "highAccuracy": "높은 정확도",
-      "highAccuracyDesc": "신뢰할 수 있는 AI 검증 결과",
       "multiDimensional": "다차원",
       "multiDimensionalDesc": "Multi-factor security scoring",
       "liveStatusTitle": "포괄적인 보안 분석",

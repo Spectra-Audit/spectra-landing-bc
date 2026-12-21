@@ -105,8 +105,6 @@
       "scanTime": "Аудиты ≤20 мин",
       "aiPoweredAnalysis": "ИИ-анализ",
       "aiPoweredAnalysisDesc": "Быстрое автоматизированное сканирование безопасности",
-      "highAccuracy": "Высокая точность",
-      "highAccuracyDesc": "Проверенные ИИ результаты, которым можно доверять",
       "multiDimensional": "Многомерный",
       "multiDimensionalDesc": "Multi-factor security scoring",
       "liveStatusTitle": "Комплексный анализ безопасности",

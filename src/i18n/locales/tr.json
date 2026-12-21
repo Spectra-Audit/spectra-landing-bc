@@ -105,8 +105,6 @@
       "scanTime": "≤20 Dakika Denetimler",
       "aiPoweredAnalysis": "AI Destekli Analiz",
       "aiPoweredAnalysisDesc": "Hızlı, otomatik güvenlik taraması",
-      "highAccuracy": "Yüksek Doğruluk",
-      "highAccuracyDesc": "Güvenebileceğiniz AI doğrulanmış sonuçlar",
       "multiDimensional": "Çok Boyutlu",
       "multiDimensionalDesc": "Multi-factor security scoring",
       "liveStatusTitle": "Kapsamlı güvenlik analizi",

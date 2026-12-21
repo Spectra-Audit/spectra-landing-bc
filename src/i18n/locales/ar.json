@@ -105,8 +105,6 @@
       "scanTime": "تدقيقات ≤20 دقيقة",
       "aiPoweredAnalysis": "تحليل مدعوم بالذكاء الاصطناعي",
       "aiPoweredAnalysisDesc": "فحص أمان سريع وآلي",
-      "highAccuracy": "دقة عالية",
-      "highAccuracyDesc": "نتائج verified بالذكاء الاصطناعي يمكنك الثقة بها",
       "multiDimensional": "متعدد الأبعاد",
       "multiDimensionalDesc": "Multi-factor security scoring",
       "liveStatusTitle": "تحليل أمان شامل",
