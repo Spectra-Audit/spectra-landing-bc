@@ -197,7 +197,8 @@ CI is not a gate for Vercel by itself. Requiring the checks `test`, `build` and
 `security` on `main` (branch protection), or Deployment Checks in Vercel, makes it one.
 
 [`vercel.json`](vercel.json) holds the headers and caching rules. [`netlify.toml`](netlify.toml) builds the
-same site on Netlify and is not in use (checked 23 December 2026).
+same site on Netlify and is not in use (checked 23 December 2026). Additional security headers
+(including HSTS) are applied in [`next.config.js`](next.config.js).
 
 ## Contributing
 
