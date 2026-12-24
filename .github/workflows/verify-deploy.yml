@@ -2,7 +2,7 @@ name: Verify deploy
 
 # Vercel deploys every push to main and reports it to GitHub as a deployment.
 # This runs when production is up and checks the live site. A red run means: roll
-# back, see RELEASES.md.
+# back, see README.md, "Deployment".
 on:
   deployment_status:
   workflow_dispatch:
