@@ -181,12 +181,24 @@ If a key is missing for a locale at runtime, next-intl falls back to a readable 
 
 ## Deployment
 
-This site is configured for **both Netlify and Vercel** — either can build and host it from the same source.
+A merge to `main` is the release: Vercel builds that commit and points
+www.spectra-audit.com at it. Every PR gets a preview URL from Vercel and runs
+`ci.yml` (types, tests, lint, the production build started and checked over HTTP, a
+secret scan, a dependency scan). `verify-deploy.yml` then checks the live site.
 
-- **Netlify** — [`netlify.toml`](netlify.toml): builds with `npm run build` using the `@netlify/plugin-nextjs` plugin, Node 20, and security headers (X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy) plus long-lived caching for static assets.
-- **Vercel** — [`vercel.json`](vercel.json): builds with `npm run build` using the `nextjs` framework preset, with an equivalent set of security headers and caching rules.
+**Which commit is live?** `curl -s https://www.spectra-audit.com/ | grep -o 'build-hash" content="[^"]*'`
 
-Additional security headers (including HSTS) are also applied in [`next.config.js`](next.config.js).
+**Going back.** Vercel, project `spectra-landing-bc`, Deployments, open the last good
+one, **Instant Rollback** (or `vercel rollback <deployment-url>`). No build, about a
+minute. Vercel then stops promoting new commits by itself: after the fix is on
+`main`, promote it by hand once to resume. Revert the bad commit on `main` too.
+
+CI is not a gate for Vercel by itself. Requiring the checks `test`, `build` and
+`security` on `main` (branch protection), or Deployment Checks in Vercel, makes it one.
+
+[`vercel.json`](vercel.json) holds the headers and caching rules. [`netlify.toml`](netlify.toml) builds the
+same site on Netlify and is not in use (checked 23 December 2026). Additional security headers
+(including HSTS) are applied in [`next.config.js`](next.config.js).
 
 ## Contributing
 

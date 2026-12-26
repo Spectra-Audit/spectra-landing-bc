@@ -8,12 +8,16 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: "20"
           cache: npm
@@ -24,3 +28,40 @@ jobs:
       - run: npm run type-check
       # Plain `npx jest`, not `npm run test:ci`: that script adds --coverage and the jest config enforces an 80% threshold the repo currently fails at 9.4%.
       - run: npx jest
+
+  # Until now the first full build of a change was the production deploy.
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: "20"
+          cache: npm
+      - run: npm install -g npm@11
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run build
+        env:
+          NEXT_TELEMETRY_DISABLED: "1"
+          VERCEL_GIT_COMMIT_SHA: ${{ github.sha }}
+      - name: Start it and check it
+        run: |
+          npx next start --port 3100 &
+          node scripts/smoke-live.mjs http://localhost:3100 "$GITHUB_SHA" --wait 60
+
+  security:
+    runs-on: ubuntu-latest
+    env:
+      BASE_REF: ${{ github.event.pull_request.base.sha || github.event.before }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
+      - name: No secrets in the new commits
+        run: |
+          docker run --rm -v "$PWD:/repo" -w /repo \
+            zricethezav/gitleaks@sha256:cdbb7c955abce02001a9f6c9f602fb195b7fadc1e812065883f695d1eeaba854 \
+            git --redact --no-banner --log-opts="$BASE_REF..HEAD" /repo
+      - name: No high or critical vulnerabilities in what ships
+        run: npm audit --omit=dev --audit-level=high

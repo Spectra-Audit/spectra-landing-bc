@@ -32,6 +32,10 @@ export const siteViewport: Viewport = {
 export default function SiteHeadMeta() {
   return (
     <>
+      {/* Which commit this is. Vercel sets the variable at build time; a local
+          build has none. verify-deploy.yml compares it with the deployed commit. */}
+      <meta name="build-hash" content={process.env.VERCEL_GIT_COMMIT_SHA ?? 'dev'} />
+
       {/* Mobile config. The viewport itself is declared via the `viewport`
           export (see `siteViewport` above), not here. */}
       <meta name="theme-color" content="#1f2937" />
